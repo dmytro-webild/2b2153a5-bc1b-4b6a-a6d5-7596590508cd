@@ -82,37 +82,37 @@ export default function AboutPage() {
             {
               id: "1",
               name: "Sarah Mitchell",
-              imageSrc: "http://img.b2bpic.net/free-photo/confident-beautiful-young-businesswoman-looking-camera-head-shot-portrait_1163-4928.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/confident-beautiful-young-businesswoman-looking-camera-head-shot-portrait_1163-4928.jpg?_wi=2",
               imageAlt: "professional headshot business portrait woman executive",
             },
             {
               id: "2",
               name: "James Chen",
-              imageSrc: "http://img.b2bpic.net/free-photo/close-up-portrait-young-handsome-successful-man_1163-5475.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/close-up-portrait-young-handsome-successful-man_1163-5475.jpg?_wi=3",
               imageAlt: "professional headshot business portrait man executive",
             },
             {
               id: "3",
               name: "Emma Rodriguez",
-              imageSrc: "http://img.b2bpic.net/free-photo/happy-ethnic-executive-woman-looking-camera_1098-20037.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/happy-ethnic-executive-woman-looking-camera_1098-20037.jpg?_wi=2",
               imageAlt: "professional headshot business portrait woman diverse",
             },
             {
               id: "4",
               name: "Michael Thompson",
-              imageSrc: "http://img.b2bpic.net/free-photo/smiling-african-businessman-wearing-suit-headshot-vertical-portrait-with-team_1163-3924.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/smiling-african-businessman-wearing-suit-headshot-vertical-portrait-with-team_1163-3924.jpg?_wi=2",
               imageAlt: "professional headshot business portrait man diverse",
             },
             {
               id: "5",
               name: "Lisa Anderson",
-              imageSrc: "http://img.b2bpic.net/free-photo/successful-businesswoman-ready-challenges_1163-4336.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/successful-businesswoman-ready-challenges_1163-4336.jpg?_wi=2",
               imageAlt: "professional headshot business portrait woman professional",
             },
             {
               id: "6",
               name: "David Kumar",
-              imageSrc: "http://img.b2bpic.net/free-photo/close-up-portrait-young-handsome-successful-man_1163-5475.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/close-up-portrait-young-handsome-successful-man_1163-5475.jpg?_wi=4",
               imageAlt: "professional headshot business portrait man professional",
             },
           ]}

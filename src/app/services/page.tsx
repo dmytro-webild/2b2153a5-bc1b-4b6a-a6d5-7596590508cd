@@ -53,7 +53,7 @@ export default function ServicesPage() {
           tag="Core Services"
           tagIcon={CheckCircle}
           tagAnimation="slide-up"
-          imageSrc="http://img.b2bpic.net/free-photo/business-meeting-office_1268-21517.jpg"
+          imageSrc="http://img.b2bpic.net/free-photo/business-meeting-office_1268-21517.jpg?_wi=2"
           imageAlt="business strategy planning consulting boardroom"
           mediaAnimation="slide-up"
           useInvertedBackground={false}
